@@ -1,0 +1,38 @@
+# 進捗メモ（作業中のメモファイル）
+*_進捗メモ.md
+_進捗メモ.md
+
+# Node modules
+node_modules/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Private or sensitive files
+*_private.md
+*_secret.md
+credentials.json
+*.key
+*.pem
+
+# Backup files
+*.bak
+*.backup
